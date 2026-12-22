@@ -1,0 +1,7 @@
+{
+	"name": "mayfairfitnesswebsite",
+	"compatibility_date": "2026-02-03",
+	"pages_build_output_dir": "./frontend/build"
+	// TODO: After creating the Mayfair D1 leads database, add:
+	// "d1_databases": [{ "binding": "DB", "database_name": "mayfair-fitness-leads", "database_id": "..." }]
+}

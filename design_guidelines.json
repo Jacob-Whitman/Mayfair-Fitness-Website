@@ -1,0 +1,171 @@
+{
+  "identity": {
+    "persona": "E1",
+    "tone": "High-Voltage Athleticism meets Digital Luxury",
+    "core_philosophy": "Fusion over Imitation. Emotion First. Content is King."
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Barlow Condensed, sans-serif",
+      "body": "DM Sans, sans-serif",
+      "accent": "Teko, sans-serif"
+    },
+    "import_instructions": "Import fonts from Google Fonts: https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;700&family=Teko:wght@300;400;500;600;700&display=swap",
+    "usage_rules": {
+      "headings": "Uppercase, tracking-tight, font-black (800/900). Use for all H1-H3.",
+      "body": "Regular or Medium weight. High legibility. tracking-normal.",
+      "captions": "Uppercase, tracking-widest (0.2em), small size."
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": {
+        "default": "#050505",
+        "paper": "#0F0F11",
+        "subtle": "#1A1A1D"
+      },
+      "primary": {
+        "main": "#FF5500",
+        "hover": "#FF7733",
+        "foreground": "#FFFFFF"
+      },
+      "secondary": {
+        "main": "#6D28D9",
+        "hover": "#7C3AED",
+        "foreground": "#FFFFFF"
+      },
+      "neutral": {
+        "50": "#FAFAFA",
+        "100": "#F5F5F5",
+        "200": "#E5E5E5",
+        "300": "#D4D4D4",
+        "400": "#A3A3A3",
+        "500": "#737373",
+        "600": "#525252",
+        "700": "#404040",
+        "800": "#262626",
+        "900": "#171717"
+      },
+      "accent": {
+        "neon_orange": "#FF3D00",
+        "neon_purple": "#8B5CF6",
+        "success": "#00E676",
+        "error": "#FF1744"
+      }
+    },
+    "tailwind_config_extension": {
+      "colors": {
+        "brand-orange": "#FF5500",
+        "brand-purple": "#6D28D9",
+        "obsidian": "#050505",
+        "charcoal": "#0F0F11",
+        "slate-glass": "rgba(255, 255, 255, 0.05)"
+      }
+    }
+  },
+  "visual_enhancers": {
+    "gradients": {
+      "hero_overlay": "linear-gradient(180deg, rgba(5,5,5,0) 0%, rgba(5,5,5,0.8) 80%, #050505 100%)",
+      "brand_glow": "radial-gradient(circle at center, rgba(109, 40, 217, 0.15) 0%, rgba(5, 5, 5, 0) 70%)",
+      "text_gradient": "linear-gradient(to right, #FFFFFF, #A3A3A3)"
+    },
+    "shadows": {
+      "neon_glow": "0 0 20px rgba(255, 85, 0, 0.3)",
+      "card_hover": "0 20px 40px -10px rgba(0,0,0,0.5)"
+    },
+    "borders": {
+      "glass": "1px solid rgba(255, 255, 255, 0.1)",
+      "active": "1px solid #FF5500"
+    },
+    "textures": {
+      "noise": "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E\")"
+    }
+  },
+  "layout_strategies": {
+    "marketing_grid": "The Tetris Grid: grid-cols-1 md:grid-cols-12 gap-4 md:gap-8. Use col-span-full for hero, col-span-6 for features, col-span-4 for cards.",
+    "dashboard_grid": "High Density: grid-cols-1 md:grid-cols-4 gap-4. Compact, data-rich.",
+    "spacing": {
+      "section_padding": "py-20 md:py-32",
+      "container_padding": "px-4 md:px-8 lg:px-12",
+      "element_gap": "gap-6"
+    }
+  },
+  "component_rules": {
+    "buttons": {
+      "primary": "bg-brand-orange text-white font-bold uppercase tracking-wider hover:bg-orange-600 transition-all duration-300 rounded-sm shadow-[0_0_15px_rgba(255,85,0,0.3)] hover:shadow-[0_0_25px_rgba(255,85,0,0.5)]",
+      "secondary": "bg-transparent border border-white/20 text-white hover:bg-white/10 uppercase tracking-wider rounded-sm backdrop-blur-sm",
+      "ghost": "text-gray-400 hover:text-brand-orange uppercase tracking-wider"
+    },
+    "cards": {
+      "feature": "bg-charcoal/50 border border-white/5 backdrop-blur-md p-8 hover:border-brand-purple/50 transition-colors group relative overflow-hidden",
+      "location": "bg-neutral-900 border border-neutral-800 hover:border-brand-orange/50 transition-all p-0 overflow-hidden flex flex-col"
+    },
+    "inputs": {
+      "style": "bg-neutral-900/50 border-neutral-800 focus:border-brand-orange focus:ring-1 focus:ring-brand-orange text-white placeholder:text-neutral-600 rounded-sm h-12"
+    }
+  },
+  "image_urls": {
+    "hero": {
+      "main": "https://images.unsplash.com/photo-1671970922029-0430d2ae122c?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "alt": "Dark atmospheric gym interior with equipment"
+    },
+    "locations": {
+      "finder_bg": "https://images.unsplash.com/photo-1758223520574-a6911a5aa504?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "card_1": "https://images.unsplash.com/photo-1741940513798-4ce04b95ffda?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "card_2": "https://images.unsplash.com/photo-1559369064-c4d65141e408?crop=entropy&cs=srgb&fm=jpg&q=85"
+    },
+    "training": {
+      "personal": "https://images.pexels.com/photos/6551095/pexels-photo-6551095.jpeg",
+      "group": "https://images.unsplash.com/photo-1758875569118-ca98d110a1fa?crop=entropy&cs=srgb&fm=jpg&q=85"
+    },
+    "placeholders": {
+      "logo": "https://placehold.co/200x50/050505/FF5500?text=GIANT+FITNESS",
+      "map": "https://placehold.co/800x600/1a1a1d/666?text=Map+View"
+    }
+  },
+  "motion_guidelines": {
+    "library": "framer-motion",
+    "transitions": {
+      "default": "type: 'spring', stiffness: 300, damping: 30",
+      "slow": "duration: 0.8, ease: [0.16, 1, 0.3, 1]"
+    },
+    "scroll": "Use Lenis for smooth scrolling. Parallax on hero images."
+  },
+  "accessibility_checklist": [
+    "Ensure 4.5:1 contrast ratio for text.",
+    "Use aria-labels for all icon buttons.",
+    "Focus states must be visible (ring-2 ring-brand-orange).",
+    "Do not rely on color alone for status."
+  ],
+  "instructions_to_main_agent": [
+    "1. SETUP: Install 'lenis' for smooth scrolling and 'framer-motion' for animations.",
+    "2. THEME: Force dark mode by default. Add 'dark' class to html/body.",
+    "3. LAYOUT: Use the 'Tetris Grid' for the homepage. Don't just stack sections.",
+    "4. NAV: Create a sticky glassmorphism navbar. Logo left, Links center, 'Join Now' CTA right (Pink).",
+    "5. HERO: Full screen height (h-screen). Dark overlay. Big bold H1 'YOUR BEST SELF STARTS HERE'.",
+    "6. LOCATIONS: This is the core feature. Use a split layout (Map Left/List Right on Desktop, Stacked on Mobile).",
+    "7. FORMS: Use Shadcn Form components but style them with the 'inputs' rules above.",
+    "8. FOOTER: Massive footer. 'JERSEY GIRLS' text in background (opacity 5%).",
+    "9. CRITICAL: Do not use gradients for text unless it's a very subtle shine. Keep text readable."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
