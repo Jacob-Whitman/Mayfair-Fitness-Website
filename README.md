@@ -42,9 +42,11 @@ npm start
 4. **Email (Resend)** — set `RESEND_API_KEY` secret in the Pages project, verify the
    sending domain, and confirm `SENDER_EMAIL` / `CONTACT_EMAIL` in `wrangler.toml`.
    See `EMAIL_ROUTING.md`.
-5. **Turnstile** — create a Turnstile widget for the domain, set
-   `TURNSTILE_SECRET_KEY` (secret) and the site key used by
-   `frontend/src/components/TurnstileWidget.jsx` (`REACT_APP_TURNSTILE_SITE_KEY`).
+5. **Turnstile** — widget created; site key is set in
+   `frontend/src/components/TurnstileWidget.jsx`. Remaining: set
+   `TURNSTILE_SECRET_KEY` as a secret on the Pages project once it exists
+   (dashboard → Pages → Settings, or
+   `wrangler pages secret put TURNSTILE_SECRET_KEY --project-name <name>`).
 6. **D1 leads database (optional)** — `wrangler d1 create mayfair-fitness-leads`,
    apply `frontend/schema/`, then uncomment the binding in `wrangler.toml`.
 7. **KV rate limiting (optional)** — create a namespace and uncomment the binding.

@@ -1,10 +1,8 @@
 import { useEffect, useRef } from "react";
 
-// TODO: Create a Turnstile widget for mayfairfitnessphiladelphia.com in the
-// Cloudflare dashboard and put its SITE key here (the secret key goes in the
-// Pages env as TURNSTILE_SECRET_KEY). This key is the Jersey Girls site's key
-// and will not work on the Mayfair domain.
-const TURNSTILE_SITE_KEY = "0x4AAAAAACjU3-2918AA2-lc";
+// Mayfair Fitness widget site key (secret key lives in the Pages env as
+// TURNSTILE_SECRET_KEY, set via the Cloudflare dashboard or wrangler).
+const TURNSTILE_SITE_KEY = "0x4AAAAAAG8ciiiQvWBtaBdf";
 const SCRIPT_URL = "https://challenges.cloudflare.com/turnstile/v0/api.js";
 
 /**
@@ -29,6 +27,7 @@ export function TurnstileWidget({ onVerify, onExpire, theme = "light" }) {
         widgetIdRef.current = window.turnstile.render(containerRef.current, {
           sitekey: TURNSTILE_SITE_KEY,
           theme,
+          action: "turnstile-spin-v1",
           callback: (token) => onVerifyRef.current?.(token),
           "expired-callback": () => {
             onVerifyRef.current?.("");
