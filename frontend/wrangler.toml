@@ -1,0 +1,27 @@
+name = "mayfair-fitness-website"
+compatibility_date = "2026-02-03"
+pages_build_output_dir = "./build"
+
+# Environment variables for Cloudflare Pages
+# These are used during build time (for React) and runtime (for Pages Functions)
+[vars]
+# Google Tag Manager is injected via Cloudflare Zaraz/GTM integration (not build-time).
+# GA4 and Google Ads conversion tracking are configured within GTM.
+
+# Pages Functions environment variables (for /api/* endpoints)
+# Note: RESEND_API_KEY and TURNSTILE_SECRET_KEY are set as secrets on the Pages
+# project (dashboard or `wrangler pages secret put`), not here.
+# ABC Fitness is not used for this site, so ABC_* is intentionally absent.
+SENDER_EMAIL = "noreply@mayfairfitnessphiladelphia.com"
+CONTACT_EMAIL = "info@mayfairfitnessphiladelphia.com"
+
+# D1: stores free-pass (and other form) leads. Schema in frontend/schema/.
+[[d1_databases]]
+binding = "DB"
+database_name = "mayfair-fitness-leads"
+database_id = "681f406e-007b-4665-b5f7-2234d19cbf65"
+
+# KV: rate limiting for form submissions.
+[[kv_namespaces]]
+binding = "RATE_LIMIT_KV"
+id = "464c0882f3ce433a91020e9745a32fce"
