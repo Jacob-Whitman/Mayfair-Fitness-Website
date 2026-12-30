@@ -1,6 +1,7 @@
 import { Link, useLocation } from "react-router-dom";
 import { MapPin, Phone, Navigation } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { analytics } from "@/lib/utils";
 
 export const MobileStickyCTA = () => {
   const location = useLocation();
@@ -20,7 +21,7 @@ export const MobileStickyCTA = () => {
           asChild
           data-testid="mobile-cta-call"
         >
-          <a href="tel:+12673434500">
+          <a href="tel:+12673434500" onClick={() => analytics.trackPhoneClick('(267) 343-4500', 'mobile_sticky_cta')}>
             <Phone className="w-4 h-4 mr-2" />
             Call
           </a>

@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Phone, Mail, MapPin } from "lucide-react";
+import { analytics } from "@/lib/utils";
 
 export const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -61,7 +62,7 @@ export const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-center gap-3 text-gray-400 text-sm">
                 <Phone className="w-4 h-4 text-brand-maroon flex-shrink-0" />
-                <a href="tel:+12673434500" className="hover:text-brand-maroon transition-colors">(267) 343-4500</a>
+                <a href="tel:+12673434500" className="hover:text-brand-maroon transition-colors" onClick={() => analytics.trackPhoneClick('(267) 343-4500', 'footer')}>(267) 343-4500</a>
               </li>
               <li className="flex items-center gap-3 text-gray-700 text-sm">
                 <Mail className="w-4 h-4 text-brand-maroon flex-shrink-0" />

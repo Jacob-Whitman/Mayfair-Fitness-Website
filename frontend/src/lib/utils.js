@@ -43,6 +43,10 @@ export const analytics = {
   trackFreePassSubmit: (locationId, locationName = '') => {
     analytics.track('free_pass_conversion', { location_id: locationId, location_name: locationName });
   },
+
+  trackPhoneClick: (phoneNumber, source = '') => {
+    analytics.track('phone_call_click', { phone_number: phoneNumber, click_source: source });
+  },
 };
 
 // API base URL (fallback to same-origin /api when env not set)

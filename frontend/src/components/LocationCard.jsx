@@ -79,7 +79,7 @@ export default function LocationCard({ location, index, onSignupClick }) {
                 <a
                   href={`tel:${location.phone}`}
                   className="hover:text-brand-maroon transition-colors"
-                  onClick={(e) => e.stopPropagation()}
+                  onClick={(e) => { e.stopPropagation(); analytics.trackPhoneClick(location.phone, 'location_card'); }}
                 >
                   {location.phone}
                 </a>

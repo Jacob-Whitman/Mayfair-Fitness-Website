@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { MapPin, Lock, Wifi, Car, Users, Dumbbell, Activity, Phone, Gift } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SEO } from "@/components/SEO";
+import { analytics } from "@/lib/utils";
 
 // TODO: Replace with Mayfair Fitness's real membership plans and pricing when confirmed.
 
@@ -140,7 +141,7 @@ export default function MembershipsPage() {
                 no hidden fees.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
-                <a href="tel:+12673434500">
+                <a href="tel:+12673434500" onClick={() => analytics.trackPhoneClick('(267) 343-4500', 'memberships_cta')}>
                   <Button
                     size="lg"
                     className="h-14 px-8 bg-white text-brand-maroon hover:bg-gray-100 font-bold uppercase tracking-wider"

@@ -305,7 +305,7 @@ export default function LocationDetailPage() {
                   <h1 className="text-3xl md:text-5xl font-heading font-black text-gray-900 mb-4" data-testid="location-name">{locationData.name}</h1>
                   <div className="space-y-3">
                     <div className="flex items-start gap-3 text-gray-700"><MapPin className="w-5 h-5 text-brand-maroon mt-0.5" /><span>{locationData.address}, {locationData.city}, {locationData.state} {locationData.zip_code}</span></div>
-                    <div className="flex items-center gap-3 text-gray-700"><Phone className="w-5 h-5 text-brand-maroon" /><a href={`tel:${locationData.phone}`} className="hover:text-brand-maroon">{locationData.phone}</a></div>
+                    <div className="flex items-center gap-3 text-gray-700"><Phone className="w-5 h-5 text-brand-maroon" /><a href={`tel:${locationData.phone}`} className="hover:text-brand-maroon" onClick={() => analytics.trackPhoneClick(locationData.phone, 'location_detail')}>{locationData.phone}</a></div>
                     <div className="flex items-center gap-3 text-gray-700"><Clock className="w-5 h-5 text-brand-maroon" /><span>{locationData.hours_note || `Today: ${getTodaysHours(locationData.hours)}`}</span></div>
                   </div>
                 </div>

@@ -12,7 +12,9 @@ pages_build_output_dir = "./build"
 # Note: RESEND_API_KEY and TURNSTILE_SECRET_KEY are set as secrets on the Pages
 # project (dashboard or `wrangler pages secret put`), not here.
 # ABC Fitness is not used for this site, so ABC_* is intentionally absent.
-SENDER_EMAIL = "noreply@mayfairfitnessphiladelphia.com"
+# Sends via the shared mailcopilot.app domain already verified in Resend
+# (same as the Giant Fitness / Jersey Girls sites).
+SENDER_EMAIL = "Mayfair Fitness <noreply@mailcopilot.app>"
 CONTACT_EMAIL = "info@mayfairfitnessphiladelphia.com"
 
 # D1: stores free-pass (and other form) leads. Schema in frontend/schema/.
