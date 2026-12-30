@@ -47,6 +47,10 @@ export const analytics = {
   trackPhoneClick: (phoneNumber, source = '') => {
     analytics.track('phone_call_click', { phone_number: phoneNumber, click_source: source });
   },
+
+  trackDirectionsClick: (source = '') => {
+    analytics.track('directions_click', { click_source: source });
+  },
 };
 
 // API base URL (fallback to same-origin /api when env not set)

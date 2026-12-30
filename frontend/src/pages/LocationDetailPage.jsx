@@ -319,7 +319,7 @@ export default function LocationDetailPage() {
                       <Button size="lg" type="button" className="w-full bg-brand-maroon hover:bg-brand-maroon-hover text-white font-bold uppercase" data-testid="free-pass-btn">Get a Free Day Pass</Button>
                     </Link>
                   )}
-                  <a href={locationData.directions_url} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto lg:w-full"><Button size="lg" variant="outline" className="w-full border-gray-300 text-gray-700 hover:bg-gray-50" data-testid="get-directions-btn"><Navigation className="w-4 h-4 mr-2" />Get Directions</Button></a>
+                  <a href={locationData.directions_url} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto lg:w-full" onClick={() => analytics.trackDirectionsClick('location_detail')}><Button size="lg" variant="outline" className="w-full border-gray-300 text-gray-700 hover:bg-gray-50" data-testid="get-directions-btn"><Navigation className="w-4 h-4 mr-2" />Get Directions</Button></a>
                 </div>
               </div>
             </div>

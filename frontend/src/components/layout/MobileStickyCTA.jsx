@@ -32,7 +32,7 @@ export const MobileStickyCTA = () => {
           asChild
           data-testid="mobile-cta-directions"
         >
-          <a href="https://maps.google.com/?q=7416+Frankford+Ave+Philadelphia+PA+19136" target="_blank" rel="noopener noreferrer">
+          <a href="https://maps.google.com/?q=7416+Frankford+Ave+Philadelphia+PA+19136" target="_blank" rel="noopener noreferrer" onClick={() => analytics.trackDirectionsClick('mobile_sticky_cta')}>
             <Navigation className="w-4 h-4 mr-2" />
             Directions
           </a>
